@@ -94,11 +94,16 @@ The questions that Madunong cannot answer become a public research agenda, but o
 
 ## 7. Wireframes
 
-![Question screen](wireframes/01-question.png)
+*Illustrative only: names, titles and citations are placeholders.*
 
-![Answer with citations and disagreement](wireframes/02-answer.png)
+| Original sketch | Cleaned wireframe | Page Description |
+|---|---|---|
+| ![Question screen](wireframes/01-question-handsketch.png) | ![Question screen](wireframes/01-question_demo.png) | ![Question screen](wireframes/01-question_desc.png) |
 
-![Author opt-in and withdrawal](wireframes/03-author-consent.png)
+
+| ![Answer with citations and disagreement](wireframes/02-answer-handsketch.png) | ![Answer with citations and disagreement](wireframes/02-answer_demo.png) | ![Answer with citations and disagreement](wireframes/02-answer_desc.png) |
+
+| ![Author opt-in and withdrawal](wireframes/03-author-consent-handsketch.png) | ![Author opt-in and withdrawal](wireframes/03-author-consent_demo.png) | ![Author opt-in and withdrawal](wireframes/03-author-consent_desc.png) |
 
 ## 8. Roadmap (12 months, June 2027 – May 2028)
 
